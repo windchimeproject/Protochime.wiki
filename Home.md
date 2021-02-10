@@ -7,3 +7,14 @@ The basic idea for Protochime is to first get an array of [accelerometers](https
 This next section gives an overview of the parts to be used in the project so far:
 
 Here is [documentation](https://github.com/windchimeproject/Protochime/blob/ReadMeEdits/Achieving%20Best%20Noise%20Performance%20with%20ADXL1002.pdf) to serve as a reference in achieving the best performance with ADXL1002.
+
+# Hardware Components
+  * Accelerometers ADXL1002
+  * Power Supply
+  * ADC
+# Software
+  * Fast Data (Digitizing accelerometers at MS/s)
+  * Slow Data (Temperature etc. at 1/s)
+  * Control: Power Supply 
+# Design Considerations
+  * Measuring the speed of sound
