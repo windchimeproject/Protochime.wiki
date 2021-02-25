@@ -1,6 +1,6 @@
 Shengchao, Feb. 2021
 
-Here we document how to setup the software environment needed for Protochime. The operations ARE **redundant** but work, so if you find steps that can be skipped, feel free to edit this note. 
+Here we document how to setup the software environment needed for Protochime. The operations ARE **redundant** but working, so if you find steps that can be skipped, feel free to edit this note. 
 
 The software installation mainly follows [Cassie's note](http://www.physics.purdue.edu/darkmatters/doku.php?id=modulation:daq:installation).
 The 2012 version of installation files are located on the Gutenberg server in the folder “darkmatters\modulation\Labview installation files”. The disk can be mounted to the new system that need for installation. Install **everything** there with 2012 version first. 
