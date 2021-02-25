@@ -13,8 +13,9 @@ Here is [documentation](https://github.com/windchimeproject/Protochime/blob/Read
   * Power Supply: KEITHLEY2220-30-1 (30V dual)
   * ADC: NI PXI 5751 ADC + NI PXI 7951r FPGA
 # Software
+  * [DAQ Setup](https://github.com/windchimeproject/Protochime/wiki/DAQ-Environment-Setup)
   * Fast Data (Digitizing accelerometers at MS/s)
   * Slow Data (Temperature etc. at 1/s)
-  * Control: Power Supply 
+  * Control Power Supply, developed based on [Keithley 22xx Series Native LabVIEW 2009 Instrument Driver version 1.2](https://www.tek.com/product/2220-30-1-software/keithley-22xx-series-native-labview-2009-instrument-driver-version-12-mod)
 # Design Considerations
   * Measuring the speed of sound
