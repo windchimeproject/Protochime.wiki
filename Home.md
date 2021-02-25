@@ -9,9 +9,9 @@ This next section gives an overview of the parts to be used in the project so fa
 Here is [documentation](https://github.com/windchimeproject/Protochime/blob/ReadMeEdits/Achieving%20Best%20Noise%20Performance%20with%20ADXL1002.pdf) to serve as a reference in achieving the best performance with ADXL1005.
 
 # Hardware Components
-  * Accelerometers ADXL1005
-  * Power Supply
-  * ADC
+  * Accelerometers: ADXL1005Z
+  * Power Supply: KEITHLEY2220-30-1 (30V dual)
+  * ADC: NI PXI 5751 ADC + NI PXI 7951r FPGA
 # Software
   * Fast Data (Digitizing accelerometers at MS/s)
   * Slow Data (Temperature etc. at 1/s)
