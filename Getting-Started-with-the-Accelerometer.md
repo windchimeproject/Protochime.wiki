@@ -2,7 +2,7 @@ ADXL1005 is a low-noise, single-axis* MEMS (Microelectronicmechanical System) wi
 
 > 1. 42 kHz resonant frequency (working in higher frequencies is not recommended)
 > 2. Provides an analog output proportional to mechanical vibration (best between around 100 Hz and 23 kHz)
-> 3. Supply operation from 3.0 to 5.25 V. To avoid possible permanent damage does not exceed 5.5 V
+> 3. Supply operation from 3.0 to 5.25 V. To avoid possible permanent damage do not exceed 5.5 V
 > 4. Capacity to measure from -100g to 100g
 > 5. A sensitivity of around 20 mV/g (see Figure 1), which means that, in the linear regime, you will measure around 20 mV for every 9.8 m/s^2 the accelerometer feels in its proper rest frame
 > 6. A low-pass filter to help prevent noise
@@ -32,4 +32,4 @@ To use the device, these are some important considerations:
 > 1. Ensure a reliable voltage supply (Done by our DC power supply)
 > 2. overrange stimulus, to be written
 > 3. Proper mounting = Ensuring mechanical transfer of the vibration to the device, it is recommended to "_use a
-sensor stud mount system while considering the mechanical interface of fixing the ADXL1005 in the stud_". ## **HOW?**
+sensor stud mount system while considering the mechanical interface of fixing the ADXL1005 in the stud_".  **HOW?**
