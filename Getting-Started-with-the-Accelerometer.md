@@ -10,7 +10,7 @@ ADXL1005 is a low-noise, single-axis* MEMS (Microelectronicmechanical System) wi
 
 <p align="center">
 <figure>
-  <img src="https://user-images.githubusercontent.com/42813055/111056810-0f11b180-8450-11eb-9803-870c75916bb5.png" alt="Macaque in the trees">
+  <img src="https://user-images.githubusercontent.com/42813055/111056810-0f11b180-8450-11eb-9803-870c75916bb5.png" alt="Histogram">
 <br>  
 <figcaption>Figure 1: Taken from the <a href="https://www.analog.com/media/en/technical-documentation/data-sheets/adxl1005.pdf">Device's datasheet</a><figcaption>
   </div>
@@ -19,7 +19,7 @@ ADXL1005 is a low-noise, single-axis* MEMS (Microelectronicmechanical System) wi
 
 <p align="center">
 <figure>
-  <img src="https://user-images.githubusercontent.com/42813055/111056810-0f11b180-8450-11eb-9803-870c75916bb5.png" alt="Macaque in the trees">
+  <img src="https://user-images.githubusercontent.com/42813055/111056868-b0990300-8450-11eb-93e6-96a77954c143.png" alt="Accelerometer zoom">
 <br>  
 <figcaption> Figure 2: ADXL1005 (black) and evaluation board (green), taken from <a href="https://www.analog.com/en/products/adxl1005.html#product-evaluationkit"> Analog Instruments</a><figcaption>
   </div>
