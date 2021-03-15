@@ -10,7 +10,7 @@ Shengchao, Feb. 2021
 Here we document how to set up the software environment needed for Protochime. The operations ARE **redundant** but working, so if you find steps that can be skipped, feel free to edit this note. 
 
 The software installation mainly follows [Cassie's note](http://www.physics.purdue.edu/darkmatters/doku.php?id=modulation:daq:installation).
-{{strike|The 2012 version of installation files is located on the Gutenberg server in the folder “darkmatters\modulation\Labview installation files”. The disk can be mounted to the new system that needs for installation. Install **everything** there with 2012 version first. }} No need for it if you install 2020 32-bit verion first. 
+<del>The 2012 version of installation files is located on the Gutenberg server in the folder “darkmatters\modulation\Labview installation files”. The disk can be mounted to the new system that needs for installation. Install **everything** there with 2012 version first. <\del> No need for it if you install 2020 32-bit verion first. 
 
 Then we install the required modules for the PXI system (currently in 2020 version, also in that folder), in this order:
 * **Labview development**
