@@ -1,5 +1,9 @@
 Shengchao, Feb. 2021
 
+**Important note: **
+**For the PXI7951R module, it is required to use 32-bit Labview Main Program and FPGA addons. Please use the one in "Labview2020 (32-bit)" folder and check appropriate packages for installation.**
+
+
 Here we document how to set up the software environment needed for Protochime. The operations ARE **redundant** but working, so if you find steps that can be skipped, feel free to edit this note. 
 
 The software installation mainly follows [Cassie's note](http://www.physics.purdue.edu/darkmatters/doku.php?id=modulation:daq:installation).
