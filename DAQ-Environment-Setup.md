@@ -1,6 +1,6 @@
 Shengchao, Feb. 2021
 
-**Important note: **
+**Important note**:
 
 **For the PXI7951R module, it is required to use 32-bit Labview Main Program and FPGA addons. Please use the one in "Labview2020 (32-bit)" folder and check appropriate packages for installation.**
 
