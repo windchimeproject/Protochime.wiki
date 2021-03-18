@@ -1,8 +1,8 @@
 Once you are familiarized with the main features of this device, it's time to check how it behaves under different stimuli.
 # Experimental Setup
 We require:
-* An accelerometer --> ADXL1005
-* An oscilloscope --> KeySight InifniiVision DSOX3012A
+* One [ADXL1005 with its evaluation board](https://www.analog.com/media/en/technical-documentation/data-sheets/adxl1005.pdf)
+* A KeySight [Keysight InfiniiVision DSOX3012A](https://www.transcat.com/media/pdf/Keysight3000AXSeries.pdf) oscilloscope
 * A T to improve impedance (See figure 1) in case our oscilloscope cannot switch to 50 Ohm. This material adds in parallel a resistor of 50 Ohm. If the oscilloscope has already the 50 Ohm option, it is not required, since it would lower the total resistance to 25 Ohm.
 *A DC Power supply --> Keithley 2220-30-1
 * A [BNC adapter](https://www.muellerelectric.com/products/bu-p1270)
