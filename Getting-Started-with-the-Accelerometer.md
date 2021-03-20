@@ -30,6 +30,15 @@ ADXL1005 is a low-noise, single-axis* MEMS (Microelectronicmechanical System) wi
 To use the device, these are some important considerations:
 
 > 1. Ensure a reliable voltage supply (Done by our DC power supply)
-> 2. overrange stimulus, to be written
+> 2. Overrange detection: Protection system inside the accelerometer that shuts down its clock for 200 to 500 micro seconds when a stimulus greater than twice the full-scale range (= -+ 200g) is applied. Figure 3 shows the behavior of the output when the overrange detector is triggered
 > 3. Proper mounting = Ensuring mechanical transfer of the vibration to the device, it is recommended to "_use a
 sensor stud mount system while considering the mechanical interface of fixing the ADXL1005 in the stud_".  **HOW?**
+
+<p align="center">
+<figure>
+  <img src="https://user-images.githubusercontent.com/42813055/111856783-89847a80-8903-11eb-8f77-86af0705002a.png" alt="overrange_plot">
+<br>  
+<figcaption> Figure 3: Overrange response <a href="https://www.analog.com/media/en/technical-documentation/data-sheets/adxl1005.pdf"> ADXL1005 Datasheet</a><figcaption>
+  </div>
+</figure>
+</p>
