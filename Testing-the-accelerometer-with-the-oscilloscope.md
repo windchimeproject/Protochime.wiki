@@ -59,6 +59,21 @@ Finally, clamp the platform to the table to avoid other vibration contributions 
 </figure>
 </p>
 
-## Noise behavior
+## Sensitivity along other axes
+Another test to check the sensor is to measure the response of the system in its correct position (sensitivity axis parallel to the vibrating surface's normal vector) and compare it to the case when the accelerometer is rotated 90 degrees. Results are shown below. This experiment proves that the signals acquired are caused by the physical accelerations measured by the sensor, had the output been similar, it would have meant that the main contribution to the signal was not coming from the vibration of the platform, but from other effects not well characterized like noise, reflection from the oscilloscope back to the cabling, etc.
+
+Correct position             |  Position rotated by 90°
+:--------------------------------------------------------------------------------------------------------------:|:--------------------------------------------------------------------------------------------------------------:
+![image](https://user-images.githubusercontent.com/42813055/111934400-b36ea600-8a97-11eb-8bd4-cc3930ad3ac9.png) |  ![image](https://user-images.githubusercontent.com/42813055/111934436-c8e3d000-8a97-11eb-92e4-25f8d1b0d815.png)
 
 ## Single frequency response
+A single frequency sound was played near the resonance frequency of the accelerometer (10 kHz) at 9274 Hz. Figure 5 shows the measurement of the vibration caused in the sensor (yellow). A powerful tool to find the frequencies involved in the signal is to use the Fast Fourier Transform (FFT) on the oscilloscope. To do this, press the _math_ button, look for the FFT option, adjust the y scale to Vrms, and the x scale to range between DC (or a few Hz) and around 20kHz. The result is shown in color purple, where a single peak centered at around 9.27 kHz is found, agreeing with expectations. **Note** that the FFT allows the opportunity to study the bandwidth of the sensor's response, which could be a useful approach to calculate its precision.
+
+<p align="center">
+<figure>
+  <img src="https://user-images.githubusercontent.com/42813055/111933701-62aa7d80-8a96-11eb-93c7-864c28347354.png" alt="resonance">
+<br>  
+<figcaption>Figure 5: Single frequency response near the accelerometer's resonance.
+  </div>
+</figure>
+</p>
