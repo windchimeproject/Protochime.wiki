@@ -67,13 +67,26 @@ Correct position             |  Position rotated by 90°
 ![image](https://user-images.githubusercontent.com/42813055/111934400-b36ea600-8a97-11eb-8bd4-cc3930ad3ac9.png) |  ![image](https://user-images.githubusercontent.com/42813055/111934436-c8e3d000-8a97-11eb-92e4-25f8d1b0d815.png)
 
 ## Single frequency response
-A single frequency sound was played near the resonance frequency of the accelerometer (10 kHz) at 9274 Hz. Figure 5 shows the measurement of the vibration caused in the sensor (yellow). A powerful tool to find the frequencies involved in the signal is to use the Fast Fourier Transform (FFT) on the oscilloscope. To do this, press the _math_ button, look for the FFT option, adjust the y scale to Vrms, and the x scale to range between DC (or a few Hz) and around 20kHz. The result is shown in color purple, where a single peak centered at around 9.27 kHz is found, agreeing with expectations. **Note** that the FFT allows the opportunity to study the bandwidth of the sensor's response, which could be a useful approach to calculate its precision.
+A single frequency sound was played at 9274 Hz. Figure 5 shows the measurement of the vibration caused in the sensor (yellow). A powerful tool to find the frequencies involved in the signal is to use the Fast Fourier Transform (FFT) on the oscilloscope. To do this, press the _math_ button, look for the FFT option, adjust the y scale to Vrms, and the x scale to range between DC (or a few Hz) and around 20kHz. The result is shown in color purple, where a single peak centered at around 9.27 kHz is found, agreeing with expectations. **Note** that the FFT allows the opportunity to study the bandwidth of the sensor's response, which could be a useful approach to calculate its precision.
 
 <p align="center">
 <figure>
   <img src="https://user-images.githubusercontent.com/42813055/111933701-62aa7d80-8a96-11eb-93c7-864c28347354.png" alt="resonance">
 <br>  
 <figcaption>Figure 5: Single frequency response near the accelerometer's resonance.
+  </div>
+</figure>
+</p>
+
+##Transfer function
+The surface transducer is placed below the accelerometer and connected to the oscilloscope's wave generator. A sine wave is then passed to the transducer, with a fixed amplitude of 5.0 Vpp. With this setup, it is possible to create the transfer function of the accelerometer, which accounts for the output amplitude for a fixed input amplitude as a function of the input frequency. 
+For this study, the output amplitude was computed in the Fourier space, as the contribution of the vibration to the accelerometer's output can be better distinguished from the noise. Therefore, each amplitude shown in Figure 6 corresponds to the FFT peak with a frequency equal to the input frequency, which is also the main peak in the spectrum for input frequencies between 230 and 17kHz.
+
+<p align="center">
+<figure>
+  <img src="https://user-images.githubusercontent.com/42813055/112883252-0817af80-909c-11eb-8e57-086c7fea4467.png" alt="transfer function">
+<br>  
+<figcaption>Figure 6: Transfer function for the accelerometer using the COM 10975 Surface Transducer. Error bars are multiplied by a factor of 5
   </div>
 </figure>
 </p>
