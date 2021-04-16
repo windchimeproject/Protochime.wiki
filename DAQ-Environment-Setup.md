@@ -1,10 +1,13 @@
 Shengchao, Feb. 2021
-**More Notes (Updated Apr.2021)
+
+**More Notes (Updated Apr.2021)**
+
 Need more packages for Arduino. 
 * Arduino IDE (software)
 * LINX,  (this will be available inside VI package manager, open VI package manager and search for it, double click on it. You will reach to an installation window. Click install button visible to you in that window.)
 * LabVIEW Interface for Arduino, this will be available inside VI package manager, open VI package manager and search for it, double click on it. You will reach to an installation window. 
 See more on [Interfacing LabVIEW With Arduino](https://circuitdigest.com/microcontroller-projects/arduino-labview-interfacing-tutorial)
+
 **Important notes (Updated Mar,2021)**:
 
 * For the PXI7951R module, it is required to use 32-bit Labview Main Program and FPGA addons. Please use the one in "Labview2020 (32-bit)" folder and check appropriate packages for installation.
