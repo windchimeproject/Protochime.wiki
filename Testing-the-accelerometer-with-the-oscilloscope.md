@@ -84,9 +84,33 @@ For this study, the output amplitude was computed in the Fourier space, as the c
 
 <p align="center">
 <figure>
-  <img src="https://user-images.githubusercontent.com/42813055/112883252-0817af80-909c-11eb-8e57-086c7fea4467.png" alt="transfer function">
+  <img src="https://user-images.githubusercontent.com/42813055/115432545-7e5b8d80-a1d4-11eb-89a5-96f488a02cc0.png" alt="transfer function">
 <br>  
-<figcaption>Figure 6: Transfer function for the accelerometer using the COM 10975 Surface Transducer. Error bars are multiplied by a factor of 5
+<figcaption>Figure 6: Transfer function for the accelerometer using the COM 10975 Surface Transducer.
   </div>
 </figure>
 </p>
+
+Moreover, the low-pass filter of the accelerometer was unsoldered to study how its behavior would change in larger bandwidths, which is the expected region of interest for future gravitational constraints in Dark Matter by Windchime. We found that these commercial accelerometers respond to frequencies up to around 80 kHz, around 14% higher with respect to the ADXL1005 Datasheet report, although extremely weak for frequencies above 72 kHz. Results are shown in Figure 7 and Figure 8
+
+<p align="center">
+<figure>
+  <img src="https://user-images.githubusercontent.com/42813055/115432435-5bc97480-a1d4-11eb-8b14-6e6ab0ea0cbc.png" alt="transfer function no pass low freq">
+<br>  
+<figcaption>Figure 7: Transfer function without low-pass filter for low frequency range
+  </div>
+</figure>
+</p>
+
+<p align="center">
+<figure>
+  <img src="https://user-images.githubusercontent.com/42813055/115429142-1f484980-a1d1-11eb-9a57-3bbbdb1aff1d.png" alt="transfer function no pass high freq">
+<br>  
+<figcaption>Figure 8: Transfer function without low-pass filter for high frequency range
+  </div>
+</figure>
+</p>
+
+We identify various peak sources such as the transducer's resonance peak at around 480 Hz (corresponding to the COM10975 Datasheet report at 530 +/- 30%), the accelerometer's resonance peak at around 45 kHz, 7% higher than the value reported by its datasheet, and several secondary peaks that could be related to resonances in the mounting components. 
+
+This study sets a limit on the frequencies to be used in the full set-up of Protochime, suggests a specific bandwidth for maximum sensitivity, and characterizes the behavior and correct calibration of the sensor. Additionally, in terms of hardware, a calibration set-up was created in the process, which allows to rapidly replicate the work with other accelerometers.
