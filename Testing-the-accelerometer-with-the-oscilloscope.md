@@ -119,7 +119,7 @@ This study sets a limit on the frequencies to be used in the full set-up of Prot
 <figure>
   <img src="https://user-images.githubusercontent.com/42813055/115436010-769de800-a1d8-11eb-9275-d770af806053.png" alt="full setup">
 <br>  
-<figcaption>Figure 9: Calibration set-up
+<figcaption>Figure 9: Calibration set-up to test commercial accelerometers with an oscilloscope, a wave generator, a DC power supply, a transducer and a mounting for the sensor
   </div>
 </figure>
 </p>
