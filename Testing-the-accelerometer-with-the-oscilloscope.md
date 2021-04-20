@@ -113,4 +113,13 @@ Moreover, the low-pass filter of the accelerometer was unsoldered to study how i
 
 We identify various peak sources such as the transducer's resonance peak at around 480 Hz (corresponding to the COM10975 Datasheet report at 530 +/- 30%), the accelerometer's resonance peak at around 45 kHz, 7% higher than the value reported by its datasheet, and several secondary peaks that could be related to resonances in the mounting components. 
 
-This study sets a limit on the frequencies to be used in the full set-up of Protochime, suggests a specific bandwidth for maximum sensitivity, and characterizes the behavior and correct calibration of the sensor. Additionally, in terms of hardware, a calibration set-up was created in the process, which allows to rapidly replicate the work with other accelerometers.
+This study sets a limit on the frequencies to be used in the full set-up of Protochime, suggests a specific bandwidth for maximum sensitivity, and characterizes the behavior and correct calibration of the sensor. Additionally, in terms of hardware, the calibration set-up shown in Figure 9 was created in the process, which allows to rapidly replicate the work with other accelerometers.
+
+<p align="center">
+<figure>
+  <img src="https://user-images.githubusercontent.com/42813055/115436010-769de800-a1d8-11eb-9275-d770af806053.png" alt="full setup">
+<br>  
+<figcaption>Figure 9: Calibration set-up
+  </div>
+</figure>
+</p>
