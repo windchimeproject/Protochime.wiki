@@ -10,4 +10,12 @@ The FPGA is powered within a specific case. It collects the data from the ADC in
 
 ### ADC
 The ADC is powered by the FPGA it is inserted into. It converts the analog input to a digital data version that the FPGA can read and transfer. The possible analog input ranges from -2V to 2V, one should not input voltages significantly higher than that.
-The data the ADC transfers to the FPGA is of a format of 14 bit/datapoint. The maximum resolution between two datapoints at the current version (no amplification included) is 4 (digital), which corresponds at the moment to 4*2/(2**16-1)V.
+The data the ADC transfers to the FPGA is of a format of 14 bit/datapoint. The maximum resolution between two datapoints at the current version (no amplification included) is 4 (digital), which corresponds at the moment to 4*2/(2**16-1)V (again, no amplification included). The transformation factor between 1 (ADC output digital value) and the received voltage is 1 corresponds to 2/(2**16-1)V.
+The noise analysis on the ADCs resulted in the fact that ADC 1 (labeled as such) provides much less electronic noise than ADC 2 and is therefore to be used on the DAQ machine.
+
+### Breakout board
+The breakout board connects the accelerometers into one cable which can then go to the ADC for the data to be processed. The breakout board itself contains any wanted amplification as well as a low highpass-filter, which filters DC offsets from the inputs. The breakout board has 16 inputs, the first of which (channel 0) is to be used to measure the input voltage of the accelerometers.
+
+### Accelerometer connections and accelerometers
+The accelerometers (ADXL 1005, datasheet on the github) have six input pins, of which 3 have to be connected. These are VDD and ground on one side of the sensor and Vout on the other. The corresponding cables have connections corresponding exactly to that and need to be put on the accelerometers exactly that way. The VDD/ground part is then connected to the voltage source, the Vout part to the breakout board. The cables are relatively instable (especially the connection in between the two parts) and are therefore to be handled with care. 
+The standard minimum noise level on the accelerometer output is 75µg/sqrt(Hz). The accelerometers are to be powered with 5V DC, they can be powered from 3V to 5.25V, but their best response is at 5V. The output is ratiometric to the input (that is why the input is measured as well). The input source is one of the DC sources in the lab, connected at the 'high' labeled port of the source.
