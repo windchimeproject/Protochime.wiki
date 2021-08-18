@@ -17,9 +17,10 @@ The noise analysis on the ADCs resulted in the fact that ADC 1 (labeled as such)
 
 ### Breakout board
 The breakout board connects the accelerometers into one cable which can then go to the ADC for the data to be processed. The breakout board itself contains any wanted amplification as well as a low highpass-filter, which filters DC offsets from the inputs. The breakout board has 16 inputs, the first of which (channel 0) is to be used to measure the input voltage of the accelerometers.
+![Breakout board](https://user-images.githubusercontent.com/88897700/129829374-4a048227-c372-4889-9e03-ad1f7eeed7d6.jpg)
 
 ### Accelerometer connections and accelerometers
 The accelerometers (ADXL 1005, datasheet on the github) have six input pins, of which 3 have to be connected. These are VDD and ground on one side of the sensor and Vout on the other. The corresponding cables have connections corresponding exactly to that and need to be put on the accelerometers exactly that way. The VDD/ground part is then connected to the voltage source, the Vout part to the breakout board. The cables are relatively instable (especially the connection in between the two parts) and are therefore to be handled with care. 
 The standard minimum noise level on the accelerometer output is 75µg/sqrt(Hz). The accelerometers are to be powered with 5V DC, they can be powered from 3V to 5.25V, but their best response is at 5V. The output is ratiometric to the input (that is why the input is measured as well). The input source is one of the DC sources in the lab, connected at the 'high' labeled port of the source.
-![Accelerometer](https://user-images.githubusercontent.com/88897700/129829374-4a048227-c372-4889-9e03-ad1f7eeed7d6.jpg)
+![Accelerometer](https://user-images.githubusercontent.com/88897700/129829615-8eeaafb2-e8bd-4e89-a020-63fdf8888f19.jpg)
 ![Cable](https://user-images.githubusercontent.com/88897700/129829369-288b09f3-f5d3-4300-900d-279e2c5aea33.jpg)
