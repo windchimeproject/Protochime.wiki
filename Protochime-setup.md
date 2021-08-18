@@ -12,6 +12,7 @@ The FPGA is powered within a specific case. It collects the data from the ADC in
 The ADC is powered by the FPGA it is inserted into. It converts the analog input to a digital data version that the FPGA can read and transfer. The possible analog input ranges from -2V to 2V, one should not input voltages significantly higher than that.
 The data the ADC transfers to the FPGA is of a format of 14 bit/datapoint. The maximum resolution between two datapoints at the current version (no amplification included) is 4 (digital), which corresponds at the moment to 4*2/(2**16-1)V (again, no amplification included). The transformation factor between 1 (ADC output digital value) and the received voltage is 1 corresponds to 2/(2**16-1)V.
 The noise analysis on the ADCs resulted in the fact that ADC 1 (labeled as such) provides much less electronic noise than ADC 2 and is therefore to be used on the DAQ machine.
+![ADC view from the right](https://user-images.githubusercontent.com/88897700/129828965-d3f268f7-9076-46c9-881b-816ecfcb9c3b.jpg)
 
 ### Breakout board
 The breakout board connects the accelerometers into one cable which can then go to the ADC for the data to be processed. The breakout board itself contains any wanted amplification as well as a low highpass-filter, which filters DC offsets from the inputs. The breakout board has 16 inputs, the first of which (channel 0) is to be used to measure the input voltage of the accelerometers.
