@@ -1,0 +1,13 @@
+# Data acquisition
+## Collecting data on the DAQ machine
+The first step in collecting the data from the accelerometer array is the DAQ computer in the lab. From there, the corresponding LabView program to acquire the data is run. The project is saved under ThisPC/Desktop/NIMultiple as Juan multiple. When opened, one will need to open the PC main within the project. There, one can then see the front panel: of the code. Data is acquired by running the program via the arrow in the upper left area. The parameters in the frontpanel are to be set to 2400 (requested depth), 62 (Delay DAQ) and 500 (iter per file). The total number of iterations determines the duration of the data taking and has to be set to a multiple of iter per file, but can otherwise be chosen freely. The write to binary button has to be on to save the acquired data to files. The first 2000 iterations are deleted automatically, as they represent the overflow within the local DMA fifos within the FPGAs and therefore still contain data from the previous datarun.
+Before running the code, make sure that the folder ThisPC/Desktop/NIMultiple/binaryData is empty or at least contains fewer files than you are going to produce in your run.
+
+## Transferring the collected .dat files to a place where they can be used from the bothe external server
+To get the .dat files that contain the data to a place useable from outside, copy them first (copy the whole binaryData folder). Then empty the folder binaryData in ThisPC/darkmatters(gutenberg...)(Z:)/WINDCHIME/Protochime. Paste the folder from the NIMultiple folder in here. Now you will have access from the external bothe server.
+
+## Transforming the data to a .npy file on the bothe jupyterhub
+To transfer the files to usable files within the jupyterhub (.npy files), use the function dat_to_npy in the notebook TS_DataConversion.ipynb, saved in the folder PhysicsUndergrads/AidanKeaveney. There, you can enter a two-part filename (the first part will be before the channel number, the second after it). You also need corresponding parameters to the ones you entered in the LabView front panel. How to get the parameters is explained in the notebook next to the necessary function call. The function will create 16 .npy files (one for each channel), named filename1+channelnumber+filename2. These contain all the data you need and will be saved on the bothe jupyterhub as such. They can now be used for analysis.
+
+# Data analysis
+The data acquired by the FPGA has to be analyzed to get a result as a dark matter g-m-limit plot. This happens in the file TS_DisplayResults. The xect way each funtion works is described in the comments of that file, so here just a short description overview.
